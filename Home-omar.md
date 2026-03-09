@@ -2,3 +2,6 @@ Welcome to the Captone_Project5_DevOps wiki!
 [Pictures.zip](https://github.com/user-attachments/files/25218856/Pictures.zip)
 [iot_videos.zip](https://github.com/user-attachments/files/25270899/iot_videos.zip)
 [view sim information.zip](https://github.com/user-attachments/files/25314193/view.sim.information.zip)
+
+[iot_after-bundle.zip](https://github.com/user-attachments/files/25853946/iot_after-bundle.zip)
+[Product purchase.zip](https://github.com/user-attachments/files/25853947/Product.purchase.zip)

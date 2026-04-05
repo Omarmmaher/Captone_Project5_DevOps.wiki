@@ -8,3 +8,4 @@ Welcome to the Captone_Project5_DevOps wiki!
 
 
 [user managment.zip](https://github.com/user-attachments/files/25894159/user.managment.zip)
+[SafiaHeshamCV.pdf](https://github.com/user-attachments/files/26489404/SafiaHeshamCV.pdf)
